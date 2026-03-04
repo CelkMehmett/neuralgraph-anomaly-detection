@@ -1,0 +1,31 @@
+{
+  "dataset": "twitter",
+  "total_nodes": 2000,
+  "predicted_anomalies": 0,
+  "anomaly_ratio": 0.0,
+  "avg_anomaly_probability": 0.20872050523757935,
+  "probability_distribution": {
+    "mean": 0.20872050523757935,
+    "std": 0.03093641996383667,
+    "min": 0.10257596522569656,
+    "max": 0.46455317735671997
+  },
+  "anomaly_subgraph_metrics": {
+    "density": 0.0,
+    "avg_clustering": 0.0,
+    "num_nodes": 0,
+    "num_edges": 0,
+    "avg_degree": 0.0,
+    "connected_components": 0
+  },
+  "normal_subgraph_metrics": {
+    "num_nodes": 2000,
+    "num_edges": 4992,
+    "density": 0.002497248624312156,
+    "avg_clustering": 0.002321500721500721,
+    "avg_degree": 4.992,
+    "connected_components": 15,
+    "diameter": Infinity,
+    "avg_path_length": NaN
+  }
+}

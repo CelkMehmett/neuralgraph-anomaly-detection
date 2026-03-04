@@ -1,0 +1,5 @@
+Dataset,Type,Nodes,Edges,Density,Clustering,Avg Degree,Components
+Twitter,Normal,2000,4992,0.002497,0.002322,4.992,15
+Twitter,Anomaly,0,0,0.000000,0.000000,0.000,0
+Elliptic,Normal,795,1914,0.006064,0.004754,4.815,7
+Elliptic,Anomaly,10,2,0.044444,0.000000,0.400,8

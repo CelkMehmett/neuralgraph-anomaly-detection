@@ -1,0 +1,33 @@
+{
+  "dataset": "elliptic",
+  "total_nodes": 805,
+  "predicted_anomalies": 10,
+  "anomaly_ratio": 0.012422360479831696,
+  "avg_anomaly_probability": 0.07846789807081223,
+  "probability_distribution": {
+    "mean": 0.07846789807081223,
+    "std": 0.09535112977027893,
+    "min": 0.0027487878687679768,
+    "max": 0.9958652257919312
+  },
+  "anomaly_subgraph_metrics": {
+    "num_nodes": 10,
+    "num_edges": 2,
+    "density": 0.044444444444444446,
+    "avg_clustering": 0.0,
+    "avg_degree": 0.4,
+    "connected_components": 8,
+    "diameter": Infinity,
+    "avg_path_length": NaN
+  },
+  "normal_subgraph_metrics": {
+    "num_nodes": 795,
+    "num_edges": 1914,
+    "density": 0.006064350553680909,
+    "avg_clustering": 0.0047539183388239994,
+    "avg_degree": 4.815094339622641,
+    "connected_components": 7,
+    "diameter": Infinity,
+    "avg_path_length": NaN
+  }
+}

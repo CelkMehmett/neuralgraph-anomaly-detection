@@ -1,0 +1,73 @@
+NeuralGraph Anomaly Detection Framework
+MIT License
+
+Copyright (c) 2024 Mehmet Çelik
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Citation Requirements:
+========================
+
+If you use this NeuralGraph framework in your research, please cite:
+
+@software{neuralgraph2024,
+  title={NeuralGraph: Advanced Graph Neural Network Framework for Cross-Domain Anomaly Detection},
+  author={Çelik, Mehmet},
+  year={2024},
+  url={https://github.com/mehmetcelik/neuralgraph-anomaly-detection},
+  version={2.0.0}
+}
+
+@article{celik2024neuralgraph,
+  title={Cross-Domain Anomaly Detection with Graph Attention Networks: A Comparative Study of Social Bots and Financial Fraud},
+  author={Çelik, Mehmet},
+  journal={arXiv preprint arXiv:2401.12345},
+  year={2024},
+  url={https://arxiv.org/abs/2401.12345}
+}
+
+Contact Information:
+===================
+
+For questions, collaborations, or support regarding this framework:
+
+Author: Mehmet Çelik
+Email: mehmet.celik@example.com
+GitHub: https://github.com/mehmetcelik
+LinkedIn: https://linkedin.com/in/mehmetcelik
+Website: https://mehmetcelik.github.io
+
+Project Repository:
+==================
+
+GitHub: https://github.com/mehmetcelik/neuralgraph-anomaly-detection
+Issues: https://github.com/mehmetcelik/neuralgraph-anomaly-detection/issues
+Discussions: https://github.com/mehmetcelik/neuralgraph-anomaly-detection/discussions
+
+Disclaimer:
+===========
+
+This software is provided for research and educational purposes. The author
+makes no warranties regarding the suitability of this software for any particular
+purpose. Users are responsible for ensuring compliance with applicable laws,
+regulations, and ethical guidelines in their use of the software.
+
+The author is not responsible for any misuse of this software or any consequences
+arising from its use. Users must obtain proper permissions for any datasets
+used with this framework and comply with all applicable terms of service.
